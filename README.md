@@ -1,2 +1,2 @@
-# Clean-Code-with-Rust
-Clean Code with Rust, Published by Packt
+# Clean Code in Rust
+Clean Code in Rust, Published by Packt
